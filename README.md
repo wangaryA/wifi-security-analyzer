@@ -105,4 +105,4 @@ For educational and authorized use only. Only scan networks you own or have expl
 
 ## Author
 
-**Wangary** | [GoodStack YouTube](https://youtube.com/@GoodStack) | [Webgari](https://webgari.site) | Cybersecurity and Web Development
+**Wangary** | [Webgari](https://webgari.site) | Cybersecurity and Web Development
